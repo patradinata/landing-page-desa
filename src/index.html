@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  </head>
+  <body class="">
+    <nav class="flex justify-between items-center z-50 px-6 py-8 container mx-auto transition-all duration-300 ease-in-out fixed w-full top-0 left-0 right-0" id="navbar">
+      <a href="#" class="nav-logo text-3xl text-cream font-semibold">Way Sindi</a>
+      <ul class="hidden md:flex items-center gap-8 list-none">
+        <li><a href="#about" class="nav-link">Tentang</a></li>
+        <li><a href="#wisata" class="nav-link">Wisata</a></li>
+        <li><a href="#pantai" class="nav-link">Pantai</a></li>
+        <li><a href="#alam" class="nav-link">Alam</a></li>
+        <li><a href="#info" class="nav-link">Info</a></li>
+      </ul>
+      <!-- Mobile hamburger  -->
+      <button class="md:hidden" id="hamburger-menu">
+        <i class="fa-solid fa-bars text-2xl text-rust"></i>
+      </button>
+    </nav>
+    <!--  HERO  -->
+    <section class="relative min-h-screen flex items-center overflow-hidden bg-[url('/images/labju-hero.jpg')] bg-no-repeat bg-cover bg-center">
+      <!-- overlay -->
+      <div class="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,74,110,0.28)_0%,rgba(10,74,110,0.08)_30%,rgba(26,74,46,0.45)_72%,rgba(8,16,12,0.88)_100%)] backdrop-blur-xs"></div>
+      <div class="relative z-10 w-full max-w-6xl mx-auto px-8 pb-20">
+        <div class="flex items-center gap-3 ml-3 text-sand">
+          <i class="fa-solid fa-star"></i>
+          Pesisir Barat · Lampung · Indonesia
+        </div>
+        <h1 class="hero-title">Dusun <span class="text-sand">Way Sindi Hanuan</span><br /></h1>
+        <p class="text-white max-w-md mb-2 ml-2">Surga tersembunyi di tepi Samudra Hindia — tempat di mana hutan tropis bertemu deburan ombak, budaya Lampung yang kaya, dan keindahan alam yang belum terjamah zaman.</p>
+        <a href="#wisata" class="flex px-6 py-3 w-fit my-3 items-center gap-3 font-semibold rounded-full transition-all duration-300 bg-sand hover:bg-sand-light text-forest hover:text-sand shadow-2xl">
+          Jelajahi Sekarang
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="absolute bottom-8 right-10 z-10 flex flex-col items-center gap-2 text-white/55 text-[10px] uppercase opacity-0" style="letter-spacing: 0.22em; animation: herofade 1.2s 0.9s ease both">
+        <div class="w-px h-12 animate-scroll-line" style="background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.5))"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+    <!-- TICKER -->
+    <div class="ticker-wrap">
+      <div class="ticker-track">
+        <span class="ticker-item">🏄 Pantai Labuhan Jukung <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🌿 Hutan Tropis Pesisir Barat <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🌊 Surfing Kelas Dunia <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🦋 Ekowisata Alam Liar <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🌺 Budaya Lampung Pesisir <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🐠 Snorkeling & Diving <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">⛰️ Perbukitan Hijau Nan Asri <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🌅 Sunrise & Sunset Spektakuler <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🏄 Pantai Labuhan Jukung <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🌿 Hutan Tropis Pesisir Barat <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🌊 Surfing Kelas Dunia <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🦋 Ekowisata Alam Liar <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🌺 Budaya Lampung Pesisir <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🐠 Snorkeling & Diving <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">⛰️ Perbukitan Hijau Nan Asri <span class="text-sand mx-2">◆</span></span>
+        <span class="ticker-item">🌅 Sunrise & Sunset Spektakuler <span class="text-sand mx-2">◆</span></span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-28 px-8">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+        <div class="relative reveal-left">
+          <img src="https://images.unsplash.com/photo-1537956965359-7573183d1f57?w=800&q=80" alt="Dusun Way Sindi Hanuan" class="w-full object-cover rounded-sm block" style="height: 500px" />
+          <div class="absolute -bottom-6 -right-6 w-44 h-44 rounded-sm -z-10 bg-sand-light"></div>
+          <div class="absolute top-8 -left-6 rounded-sm p-6 text-center z-10" style="background: var(--color-forest); box-shadow: var(--shadow-forest)">
+            <div style="font-family: var(--font-display); font-size: 2.5rem; font-weight: 700; color: var(--color-sand); line-height: 1">2025</div>
+            <div class="text-[10px] uppercase text-white/65 mt-2" style="letter-spacing: 0.15em">Tahun Kunjungi</div>
+          </div>
+        </div>
+
+        <div class="reveal-right">
+          <span class="section-label">✦ Tentang Dusun</span>
+          <h2 class="section-title">Mengenal <em>Way Sindi Hanuan</em></h2>
+          <div class="divider"></div>
+          <p class="text-neutral-500 leading-[1.9] text-[.95rem] mb-4">
+            Dusun Way Sindi Hanuan terletak di Kecamatan Karya Penggawa, Kabupaten Pesisir Barat, Provinsi Lampung. Dengan posisi strategis di tepian Samudra Hindia, dusun ini menawarkan kombinasi unik antara pantai memukau, hutan tropis
+            lebat, dan kearifan budaya Lampung yang dijaga turun-temurun.
+          </p>
+          <p class="text-neutral-500 leading-[1.9] text-[.95rem]">
+            Terkenal sebagai pintu gerbang Pantai Labuhan Jukung di Krui — salah satu spot surfing terbaik di Asia Tenggara — dusun ini semakin diminati wisatawan lokal dan mancanegara.
+          </p>
+          <div class="grid grid-cols-2 gap-5 mt-9">
+            <div class="stat-card reveal" style="transition-delay: 0.05s">
+              <div class="stat-num">±12km</div>
+              <div class="stat-lbl">Garis Pantai Bersih</div>
+            </div>
+            <div class="stat-card reveal" style="transition-delay: 0.15s">
+              <div class="stat-num">5 ★</div>
+              <div class="stat-lbl">Rating Keindahan Alam</div>
+            </div>
+            <div class="stat-card reveal" style="transition-delay: 0.25s">
+              <div class="stat-num">300+</div>
+              <div class="stat-lbl">Jiwa Warga Ramah</div>
+            </div>
+            <div class="stat-card reveal" style="transition-delay: 0.35s">
+              <div class="stat-num">365</div>
+              <div class="stat-lbl">Hari Bisa Dikunjungi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVE -->
+    <div class="overflow-hidden" style="background: var(--color-cream)">
+      <svg viewBox="0 0 1440 60" class="block w-full" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,30 C240,60 480,0 720,30 C960,60 1200,0 1440,30 L1440,60 L0,60 Z" fill="var(--color-parchment)" />
+      </svg>
+    </div>
+
+    <!-- WISATA -->
+    <section id="wisata" class="bg-parchment py-24 px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-14 reveal">
+          <span class="section-label">✦ Destinasi Unggulan</span>
+          <h2 class="section-title">Wisata <em>Memukau</em></h2>
+          <div class="divider mx-auto"></div>
+          <p class="text-neutral-500 max-w-md mx-auto text-[.93rem] leading-relaxed">Beragam destinasi wisata alam dan budaya menanti Anda di Way Sindi Hanuan dan sekitarnya.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="wisata-card featured lg:col-span-2 reveal" style="transition-delay: 0.05s">
+            <img src="https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=900&q=80" alt="Pantai Labuhan Jukung" class="wisata-card-img" />
+            <div class="wisata-overlay">
+              <span class="text-3xl mb-1 block">🏄</span>
+              <div class="wisata-cat">Wisata Bahari</div>
+              <div class="wisata-title">Pantai Labuhan Jukung, Krui</div>
+              <div class="wisata-desc">Pantai ikonik dengan ombak sempurna untuk surfing. Dikenal internasional sebagai salah satu spot terbaik di Sumatera.</div>
+            </div>
+          </div>
+
+          <div class="wisata-card reveal" style="transition-delay: 0.1s">
+            <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=600&q=80" alt="Hutan" class="wisata-card-img" />
+            <div class="wisata-overlay">
+              <span class="text-3xl mb-1 block">🌿</span>
+              <div class="wisata-cat">Ekowisata</div>
+              <div class="wisata-title">Hutan Tropis Way Sindi</div>
+              <div class="wisata-desc">Jelajahi hutan tropis lebat dengan keanekaragaman hayati Sumatera yang luar biasa.</div>
+            </div>
+          </div>
+
+          <div class="wisata-card reveal" style="transition-delay: 0.15s">
+            <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=600&q=80" alt="Surfing" class="wisata-card-img" />
+            <div class="wisata-overlay">
+              <span class="text-3xl mb-1 block">🌊</span>
+              <div class="wisata-cat">Olahraga Air</div>
+              <div class="wisata-title">Surfing Ombak Luar Biasa</div>
+              <div class="wisata-desc">Ombak bersih ideal untuk pemula hingga profesional, tersedia instruktur lokal berpengalaman.</div>
+            </div>
+          </div>
+
+          <div class="wisata-card reveal" style="transition-delay: 0.2s">
+            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&q=80" alt="Snorkeling" class="wisata-card-img" />
+            <div class="wisata-overlay">
+              <span class="text-3xl mb-1 block">🐠</span>
+              <div class="wisata-cat">Bawah Laut</div>
+              <div class="wisata-title">Snorkeling & Diving</div>
+              <div class="wisata-desc">Terumbu karang berwarna-warni dengan berbagai spesies ikan tropis yang memukau.</div>
+            </div>
+          </div>
+
+          <div class="wisata-card reveal" style="transition-delay: 0.25s">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=600&q=80" alt="Sunset" class="wisata-card-img" />
+            <div class="wisata-overlay">
+              <span class="text-3xl mb-1 block">🌅</span>
+              <div class="wisata-cat">Pemandangan</div>
+              <div class="wisata-title">Sunrise & Sunset Indah</div>
+              <div class="wisata-desc">Momen emas matahari terbenam di cakrawala Samudra Hindia yang tak terlupakan.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAVE 2 -->
+    <div class="overflow-hidden bg-parchment">
+      <svg viewBox="0 0 1440 60" class="block w-full" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,30 C240,0 480,60 720,30 C960,0 1200,60 1440,30 L1440,60 L0,60 Z" fill="var(--color-cream)" />
+      </svg>
+    </div>
+
+    <!-- PANTAI LABUHAN JUKUNG -->
+    <section id="pantai" class="pantai-section flex items-center">
+      <div class="pantai-bg"></div>
+      <div class="pantai-overlay"></div>
+      <div class="relative z-10 max-w-6xl mx-auto w-full px-8 py-24 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal-left">
+          <div class="inline-flex items-center gap-2 rounded-full text-white text-xs font-medium px-4 py-2 mb-6 backdrop-blur-md" style="background: rgba(255, 255, 255, 0.13); border: 1px solid rgba(255, 255, 255, 0.25)">
+            🏄 &nbsp;Surfing Destination • Pesisir Barat
+          </div>
+          <h2 class="text-white leading-[1.08] mb-5" style="font-family: var(--font-display); font-size: clamp(2.4rem, 5vw, 4rem); font-weight: 700">
+            Pantai<br />
+            <em style="font-style: italic; color: var(--color-sand)">Labuhan Jukung</em><br />
+            Krui
+          </h2>
+          <p class="text-white/80 leading-[1.85] mb-7 text-[.94rem]">
+            Pantai Labuhan Jukung adalah permata Kabupaten Pesisir Barat yang telah mendapat pengakuan internasional. Hamparan pasir putih lembut, air biru jernih, dan ombak konsisten sempurna menjadikannya surga bagi peselancar dan pecinta
+            bahari dari seluruh dunia.
+          </p>
+          <ul class="space-y-3.5">
+            <li class="feature-item"><span class="feature-icon">🌊</span> Ombak 1–4 m ideal untuk semua level surfer</li>
+            <li class="feature-item"><span class="feature-icon">🐚</span> Pasir putih halus sepanjang 3 km</li>
+            <li class="feature-item"><span class="feature-icon">🌴</span> Pohon kelapa berjajar indah di tepi pantai</li>
+            <li class="feature-item"><span class="feature-icon">🎣</span> Wisata mancing & kuliner seafood segar</li>
+            <li class="feature-item"><span class="feature-icon">📸</span> Spot foto Instagram yang luar biasa</li>
+          </ul>
+        </div>
+
+        <div class="space-y-4 reveal-right">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="pantai-stat">
+              <div class="pantai-stat-num">Top 3</div>
+              <div class="pantai-stat-lbl">Spot Surfing Sumatera</div>
+            </div>
+            <div class="pantai-stat">
+              <div class="pantai-stat-num">3 km</div>
+              <div class="pantai-stat-lbl">Panjang Pantai</div>
+            </div>
+            <div class="pantai-stat">
+              <div class="pantai-stat-num">28°C</div>
+              <div class="pantai-stat-lbl">Suhu Air Laut</div>
+            </div>
+            <div class="pantai-stat">
+              <div class="pantai-stat-num">12 bln</div>
+              <div class="pantai-stat-lbl">Buka Sepanjang Tahun</div>
+            </div>
+          </div>
+          <div class="rounded-2xl p-6 backdrop-blur-md" style="background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2)">
+            <p class="italic text-white leading-relaxed text-lg mb-4" style="font-family: var(--font-display)">
+              "Pantai Labuhan Jukung adalah salah satu pantai paling memukau yang pernah saya kunjungi di Indonesia — bersih, indah, dan ombaknya sempurna."
+            </p>
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full flex items-center justify-center text-sm bg-sand">👤</div>
+              <div>
+                <div class="text-white font-semibold text-sm">Wisatawan Internasional</div>
+                <div class="text-white/55 text-xs mt-0.5">Google Review ★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEINDAHAN ALAM -->
+    <section id="alam" class="bg-cream py-28 px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-14">
+          <div class="reveal-left">
+            <span class="section-label">✦ Keajaiban Alam</span>
+            <h2 class="section-title">Keindahan Alam yang <em>Menakjubkan</em></h2>
+            <div class="divider"></div>
+            <p class="text-neutral-500 leading-[1.85] text-[.95rem]">
+              Way Sindi Hanuan dikelilingi kekayaan alam luar biasa — perbukitan hijau yang mengapit desa, hutan tropis jadi habitat satwa endemik Sumatera, dan sungai jernih mengalir melewati pemukiman yang asri.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 reveal-right">
+            <div class="bg-white rounded-2xl p-6 text-center" style="box-shadow: var(--shadow-card)">
+              <div class="text-4xl mb-2">🌳</div>
+              <div class="font-bold text-lg" style="font-family: var(--font-display); color: var(--color-forest)">Hutan Primer</div>
+              <div class="text-xs text-neutral-400 mt-1">Keanekaragaman hayati tinggi</div>
+            </div>
+            <div class="bg-white rounded-2xl p-6 text-center" style="box-shadow: var(--shadow-card)">
+              <div class="text-4xl mb-2">💧</div>
+              <div class="font-bold text-lg" style="font-family: var(--font-display); color: var(--color-forest)">Sungai Jernih</div>
+              <div class="text-xs text-neutral-400 mt-1">Aliran air tawar segar</div>
+            </div>
+            <div class="bg-white rounded-2xl p-6 text-center" style="box-shadow: var(--shadow-card)">
+              <div class="text-4xl mb-2">⛰️</div>
+              <div class="font-bold text-lg" style="font-family: var(--font-display); color: var(--color-forest)">Bukit Hijau</div>
+              <div class="text-xs text-neutral-400 mt-1">Panorama 360 derajat</div>
+            </div>
+            <div class="bg-white rounded-2xl p-6 text-center" style="box-shadow: var(--shadow-card)">
+              <div class="text-4xl mb-2">🦅</div>
+              <div class="font-bold text-lg" style="font-family: var(--font-display); color: var(--color-forest)">Fauna Endemik</div>
+              <div class="text-xs text-neutral-400 mt-1">Satwa liar Sumatera</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alam Grid -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3" style="grid-template-rows: auto auto">
+          <div class="alam-item col-span-2 row-span-2 reveal-scale" style="transition-delay: 0.05s">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Hutan Tropis" class="alam-img" style="min-height: 380px" />
+            <div class="alam-caption">Hutan Tropis Pesisir Barat</div>
+          </div>
+          <div class="alam-item reveal-scale" style="transition-delay: 0.1s">
+            <img src="https://images.unsplash.com/photo-1488591216722-c52d15e68add?w=600&q=80" alt="Pantai" class="alam-img" />
+            <div class="alam-caption">Pesisir Tak Terjamah</div>
+          </div>
+          <div class="alam-item reveal-scale" style="transition-delay: 0.15s">
+            <img src="https://images.unsplash.com/photo-1542332213-9b5a5a3fad35?w=600&q=80" alt="Bukit" class="alam-img" />
+            <div class="alam-caption">Perbukitan Nan Asri</div>
+          </div>
+          <div class="alam-item reveal-scale" style="transition-delay: 0.2s">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Panorama" class="alam-img" />
+            <div class="alam-caption">Panorama Memukau</div>
+          </div>
+          <div class="alam-item reveal-scale" style="transition-delay: 0.25s">
+            <img src="https://images.unsplash.com/photo-1520116468816-95b69f847357?w=600&q=80" alt="Sunset" class="alam-img" />
+            <div class="alam-caption">Senja Samudra Hindia</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote-section">
+      <div class="relative z-10 max-w-3xl mx-auto px-8 reveal">
+        <blockquote class="italic text-white leading-[1.55]" style="font-family: var(--font-display); font-size: clamp(1.7rem, 3.5vw, 2.7rem)">
+          "Di sini, alam berbicara dengan bahasa yang paling murni — angin laut, debur ombak, dan hijau hutan yang tak bertepi."
+        </blockquote>
+        <p class="mt-7 text-xs uppercase text-sand" style="letter-spacing: 0.25em">✦ Way Sindi Hanuan, Pesisir Barat · Lampung ✦</p>
+      </div>
+    </section>
+
+    <!-- AKTIVITAS -->
+    <section class="bg-cream py-28 px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-14 reveal">
+          <span class="section-label">✦ Aktivitas</span>
+          <h2 class="section-title">Apa yang Bisa <em>Kamu Lakukan?</em></h2>
+          <div class="divider mx-auto"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="exp-card reveal" style="transition-delay: 0.05s">
+            <span class="text-5xl mb-5 block">🏄</span>
+            <div class="exp-title">Surfing & Olahraga Air</div>
+            <p class="text-neutral-500 text-sm leading-[1.75]">Nikmati ombak Pantai Labuhan Jukung yang legendaris. Tersedia instruktur berpengalaman dan sewa papan selancar untuk semua level.</p>
+          </div>
+          <div class="exp-card reveal" style="transition-delay: 0.1s">
+            <span class="text-5xl mb-5 block">🥾</span>
+            <div class="exp-title">Trekking Hutan</div>
+            <p class="text-neutral-500 text-sm leading-[1.75]">Jelajahi jalur trekking melintasi hutan primer bersama pemandu lokal. Temukan air terjun tersembunyi dan flora-fauna eksotis.</p>
+          </div>
+          <div class="exp-card reveal" style="transition-delay: 0.15s">
+            <span class="text-5xl mb-5 block">🤿</span>
+            <div class="exp-title">Snorkeling & Diving</div>
+            <p class="text-neutral-500 text-sm leading-[1.75]">Selami keindahan bawah laut Pesisir Barat. Terumbu karang terjaga menjadi rumah ratusan spesies ikan tropis yang menakjubkan.</p>
+          </div>
+          <div class="exp-card reveal" style="transition-delay: 0.2s">
+            <span class="text-5xl mb-5 block">🎣</span>
+            <div class="exp-title">Wisata Mancing</div>
+            <p class="text-neutral-500 text-sm leading-[1.75]">Ikut nelayan lokal mencari ikan di laut lepas atau nikmati mancing santai di tepi pantai sambil menikmati semilir angin.</p>
+          </div>
+          <div class="exp-card reveal" style="transition-delay: 0.25s">
+            <span class="text-5xl mb-5 block">🌺</span>
+            <div class="exp-title">Wisata Budaya</div>
+            <p class="text-neutral-500 text-sm leading-[1.75]">Kenali tradisi masyarakat Lampung Pesisir. Saksikan tarian adat, kerajinan tangan, dan kuliner khas yang autentik.</p>
+          </div>
+          <div class="exp-card reveal" style="transition-delay: 0.3s">
+            <span class="text-5xl mb-5 block">📸</span>
+            <div class="exp-title">Fotografi Alam</div>
+            <p class="text-neutral-500 text-sm leading-[1.75]">Abadikan sunrise-sunset spektakuler, lanskap pantai memukau, dan kehidupan nelayan yang penuh warna dan karakter.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="bg-parchment pb-24 px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center py-16 reveal">
+          <span class="section-label">✦ Galeri Foto</span>
+          <h2 class="section-title">Keindahan dalam <em>Bingkai</em></h2>
+          <div class="divider mx-auto"></div>
+        </div>
+        <div class="flex gap-3 mb-3 reveal">
+          <img src="https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=600&q=80" alt="Pantai" class="gallery-img" style="height: 220px; flex: 2" />
+          <img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=400&q=80" alt="Surfing" class="gallery-img" style="height: 220px" />
+          <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=400&q=80" alt="Hutan" class="gallery-img" style="height: 220px" />
+        </div>
+        <div class="flex gap-3 reveal">
+          <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&q=80" alt="Snorkeling" class="gallery-img" style="height: 220px" />
+          <img src="https://images.unsplash.com/photo-1537956965359-7573183d1f57?w=400&q=80" alt="Pantai Tropis" class="gallery-img" style="height: 220px" />
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80" alt="Laut" class="gallery-img" style="height: 220px; flex: 2" />
+        </div>
+      </div>
+    </section>
+
+    <!-- INFO KUNJUNGAN -->
+    <section id="info" class="bg-parchment py-24 px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-14 reveal">
+          <span class="section-label">✦ Panduan Wisatawan</span>
+          <h2 class="section-title">Informasi <em>Kunjungan</em></h2>
+          <div class="divider mx-auto"></div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+          <div class="space-y-5">
+            <div class="info-card reveal-left">
+              <div class="text-2xl mb-3">📍</div>
+              <div class="font-bold text-xl mb-4" style="font-family: var(--font-display); color: var(--color-forest)">Lokasi & Alamat</div>
+              <div class="info-row"><span class="text-neutral-400">Dusun</span><span class="font-semibold" style="color: var(--color-forest)">Way Sindi Hanuan</span></div>
+              <div class="info-row"><span class="text-neutral-400">Kecamatan</span><span class="font-semibold" style="color: var(--color-forest)">Karya Penggawa</span></div>
+              <div class="info-row"><span class="text-neutral-400">Kabupaten</span><span class="font-semibold" style="color: var(--color-forest)">Pesisir Barat</span></div>
+              <div class="info-row"><span class="text-neutral-400">Provinsi</span><span class="font-semibold" style="color: var(--color-forest)">Lampung</span></div>
+              <div class="info-row"><span class="text-neutral-400">Negara</span><span class="font-semibold" style="color: var(--color-forest)">Indonesia</span></div>
+            </div>
+            <div class="info-card reveal-left" style="transition-delay: 0.1s">
+              <div class="text-2xl mb-3">🚗</div>
+              <div class="font-bold text-xl mb-4" style="font-family: var(--font-display); color: var(--color-forest)">Cara Menuju</div>
+              <div class="info-row"><span class="text-neutral-400">Dari Bandar Lampung</span><span class="font-semibold" style="color: var(--color-forest)">± 5–6 jam</span></div>
+              <div class="info-row"><span class="text-neutral-400">Dari Liwa (Ibukota Kab.)</span><span class="font-semibold" style="color: var(--color-forest)">± 1 jam</span></div>
+              <div class="info-row"><span class="text-neutral-400">Jalan Utama</span><span class="font-semibold" style="color: var(--color-forest)">Trans Sumatera Barat</span></div>
+              <div class="info-row"><span class="text-neutral-400">Transportasi</span><span class="font-semibold" style="color: var(--color-forest)">Bus / Travel / Mobil</span></div>
+            </div>
+          </div>
+
+          <div class="space-y-5">
+            <div class="info-card reveal-right">
+              <div class="text-2xl mb-3">⏰</div>
+              <div class="font-bold text-xl mb-4" style="font-family: var(--font-display); color: var(--color-forest)">Info Kunjungan</div>
+              <div class="info-row"><span class="text-neutral-400">Buka</span><span class="font-semibold" style="color: var(--color-forest)">Setiap hari, 24 jam</span></div>
+              <div class="info-row"><span class="text-neutral-400">Musim Terbaik</span><span class="font-semibold" style="color: var(--color-forest)">April – Oktober</span></div>
+              <div class="info-row"><span class="text-neutral-400">Cuaca</span><span class="font-semibold" style="color: var(--color-forest)">Tropis, 26–32°C</span></div>
+              <div class="info-row"><span class="text-neutral-400">Tiket Masuk</span><span class="font-semibold" style="color: var(--color-forest)">Gratis / Retribusi</span></div>
+              <div class="info-row"><span class="text-neutral-400">Akomodasi</span><span class="font-semibold" style="color: var(--color-forest)">Homestay, Villa, Hotel</span></div>
+            </div>
+            <div class="map-wrap reveal-right" style="transition-delay: 0.1s">
+              <div class="absolute inset-0" style="background: url(&quot;https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=70&quot;) center/cover; opacity: 0.35"></div>
+              <div class="relative z-10 text-center">
+                <span class="text-5xl animate-float block">📍</span>
+                <div class="font-bold text-xl mt-2" style="font-family: var(--font-display); color: var(--color-forest)">Way Sindi Hanuan</div>
+                <div class="text-sm text-neutral-500 mt-1">Kec. Karya Penggawa, Pesisir Barat</div>
+                <a
+                  href="https://maps.google.com/?q=Krui+Pesisir+Barat+Lampung"
+                  target="_blank"
+                  class="inline-flex items-center gap-2 mt-4 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors duration-300"
+                  style="background: var(--color-teal)"
+                  onmouseover="this.style.background = 'var(--color-ocean)'"
+                  onmouseout="this.style.background = 'var(--color-teal)'"
+                >
+                  🗺️ Buka Google Maps
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-forest text-white/65 pt-16 pb-8 px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+          <div>
+            <div class="text-2xl font-bold text-white mb-3" style="font-family: var(--font-display)">Way Sindi Hanuan</div>
+            <p class="text-sm leading-[1.8] text-white/55">Permata tersembunyi di Kecamatan Karya Penggawa, Kabupaten Pesisir Barat, Provinsi Lampung. Surga alam, budaya, dan pantai menakjubkan menanti Anda.</p>
+            <div class="flex gap-3 mt-5">
+              <button
+                class="w-9 h-9 rounded-full text-sm flex items-center justify-center transition-colors duration-300"
+                style="background: rgba(255, 255, 255, 0.1)"
+                onmouseover="this.style.background = 'rgba(255,255,255,.2)'"
+                onmouseout="this.style.background = 'rgba(255,255,255,.1)'"
+              >
+                📘
+              </button>
+              <button
+                class="w-9 h-9 rounded-full text-sm flex items-center justify-center transition-colors duration-300"
+                style="background: rgba(255, 255, 255, 0.1)"
+                onmouseover="this.style.background = 'rgba(255,255,255,.2)'"
+                onmouseout="this.style.background = 'rgba(255,255,255,.1)'"
+              >
+                📸
+              </button>
+              <button
+                class="w-9 h-9 rounded-full text-sm flex items-center justify-center transition-colors duration-300"
+                style="background: rgba(255, 255, 255, 0.1)"
+                onmouseover="this.style.background = 'rgba(255,255,255,.2)'"
+                onmouseout="this.style.background = 'rgba(255,255,255,.1)'"
+              >
+                🎬
+              </button>
+            </div>
+          </div>
+          <div>
+            <div class="text-[10px] uppercase mb-4 text-sand" style="letter-spacing: 0.2em">Destinasi</div>
+            <ul class="space-y-2.5 list-none">
+              <li><a href="#pantai" class="footer-link">Pantai Labuhan Jukung</a></li>
+              <li><a href="#wisata" class="footer-link">Wisata Alam</a></li>
+              <li><a href="#wisata" class="footer-link">Ekowisata Hutan</a></li>
+              <li><a href="#wisata" class="footer-link">Olahraga Air</a></li>
+              <li><a href="#wisata" class="footer-link">Wisata Budaya</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="text-[10px] uppercase mb-4 text-sand" style="letter-spacing: 0.2em">Aktivitas</div>
+            <ul class="space-y-2.5 list-none">
+              <li><a href="#" class="footer-link">Surfing</a></li>
+              <li><a href="#" class="footer-link">Snorkeling & Diving</a></li>
+              <li><a href="#" class="footer-link">Trekking Hutan</a></li>
+              <li><a href="#" class="footer-link">Wisata Mancing</a></li>
+              <li><a href="#" class="footer-link">Fotografi Alam</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="text-[10px] uppercase mb-4 text-sand" style="letter-spacing: 0.2em">Informasi</div>
+            <ul class="space-y-2.5 list-none">
+              <li><a href="#about" class="footer-link">Tentang Dusun</a></li>
+              <li><a href="#info" class="footer-link">Cara ke Sini</a></li>
+              <li><a href="#info" class="footer-link">Akomodasi</a></li>
+              <li><a href="#info" class="footer-link">Peta Lokasi</a></li>
+              <li><a href="#" class="footer-link">Kontak Kami</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row justify-between items-center mt-7 gap-3 text-xs text-white/35">
+          <span>© 2025 Dusun Way Sindi Hanuan, Pesisir Barat, Lampung. Hak dilindungi.</span>
+          <span class="px-3 py-1 rounded-full text-white/45" style="background: rgba(255, 255, 255, 0.06)"> 🌊 Jaga Alam, Jaga Keindahan </span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Float button -->
+    <a href="#" class="float-btn" aria-label="Kembali ke atas">↑</a>
+
+    <script src="/src/script.js"></script>
+  </body>
+</html>
